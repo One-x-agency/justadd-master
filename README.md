@@ -33,3 +33,7 @@ npm run dev
 npm run build
 npm run lint
 ```
+
+## License
+
+Proprietary. Copyright (c) 2026 One-x-agency. All rights reserved. See [LICENSE](LICENSE).
