@@ -1,8 +1,35 @@
-# React + Vite
+# justadd-master
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Type:** Web front-end
 
-Currently, two official plugins are available:
+## Tech stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react/README.md) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Redux Toolkit
+- React
+- React Router
+- Sass
+- Tailwind CSS
+- Vite
+
+## Project structure
+
+```
+index.html
+package-lock.json
+package.json
+public/
+README.md
+robots.txt
+src/
+vercel.json
+vite.config.js
+```
+
+## Getting started
+
+```bash
+npm install
+npm run dev
+npm run build
+npm run lint
+```
